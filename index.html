@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div>
+        <p class="eyebrow">UNIVERSITY ATTENDANCE PORTAL</p>
+        <h1>Student Attendance System</h1>
+        <p class="subtitle">Manage students and record daily attendance.</p>
+    </div>
+    <div class="date-chip" id="todayLabel"></div>
+</header>
+
+<main class="container">
+
+    <section class="stats">
+        <article class="stat-card">
+            <span>Total Students</span>
+            <strong id="totalStudents">0</strong>
+        </article>
+        <article class="stat-card">
+            <span>Present Today</span>
+            <strong id="presentCount">0</strong>
+        </article>
+        <article class="stat-card">
+            <span>Absent Today</span>
+            <strong id="absentCount">0</strong>
+        </article>
+        <article class="stat-card">
+            <span>Attendance Rate</span>
+            <strong id="attendanceRate">0%</strong>
+        </article>
+    </section>
+
+    <section class="panel">
+        <p class="eyebrow">STUDENT DIRECTORY</p>
+        <h2>Add a Student</h2>
+
+        <form id="studentForm" class="student-form">
+            <label>
+                Student Name
+                <input type="text" id="studentName"
+                    placeholder="Enter student name" required>
+            </label>
+
+            <label>
+                Student ID
+                <input type="text" id="studentId"
+                    placeholder="Enter student ID" required>
+            </label>
+
+            <label>
+                Course
+                <input type="text" id="studentCourse"
+                    placeholder="Enter course name">
+            </label>
+
+            <button type="submit" class="button primary">
+                Add Student
+            </button>
+        </form>
+
+        <p id="formMessage" class="message"></p>
+    </section>
+
+    <section class="panel">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">DAILY REGISTER</p>
+                <h2>Record Attendance</h2>
+            </div>
+
+            <label class="date-field">
+                Attendance Date
+                <input type="date" id="attendanceDate">
+            </label>
+        </div>
+
+        <div class="toolbar">
+            <input type="search" id="searchInput"
+                placeholder="Search students...">
+
+            <button class="button secondary"
+                id="exportButton" type="button">
+                Export CSV
+            </button>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Student ID</th>
+                        <th>Course</th>
+                        <th>Attendance</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                    <tr>
+                        <td colspan="4" class="empty">
+                            No students added yet.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="footnote">
+            Select Present or Absent to record attendance.
+        </p>
+    </section>
+
+    <section class="panel">
+        <p class="eyebrow">PROJECT INFORMATION</p>
+        <h2>About the System</h2>
+
+        <p class="info-text">
+            The Student Attendance System is a web-based application
+            developed using HTML, CSS and JavaScript. It allows users
+            to register students, record attendance, calculate
+            attendance percentages and export attendance records.
+        </p>
+    </section>
+
+    <footer>
+        Student Attendance System | Academic Project
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
